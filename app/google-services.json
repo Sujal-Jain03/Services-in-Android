@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "618095022596",
+    "firebase_url": "https://serivces-application-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "serivces-application",
+    "storage_bucket": "serivces-application.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:618095022596:android:e2e3308534b815395a5b51",
+        "android_client_info": {
+          "package_name": "com.example.serviceapplication"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "618095022596-mgq5pat68gu6qqvroib741ht0abtr7e1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.serviceapplication",
+            "certificate_hash": "d0d65295c1358abf7de0795582538c8d9ee7d22c"
+          }
+        },
+        {
+          "client_id": "618095022596-p0hr63525oplroqokiffdfelip6vv1o7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfvnuqaMvxgZDJWCnRJTG1ZI_QUCa8934"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "618095022596-p0hr63525oplroqokiffdfelip6vv1o7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
